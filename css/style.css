@@ -1,0 +1,23 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    height: 100dvh;
+}
+
+h1 {
+    rotate: 60deg;
+    font-size: 4em;
+}
+
+button {
+    display: block;
+    margin-top: 40px;
+}
